@@ -249,12 +249,12 @@ main,header,footer,section,.container,.hero-inner{max-width:100%}
           <p>فضاء مخصص لاستقبال الاستفسارات والاقتراحات والانشغالات والملاحظات.</p>
         </div>
         <form class="citizen-form" id="telegramForm" onsubmit="sendCitizenMessage(event)">
-          <h3>إرسال استفسار أو اقتراح أو شكوى</h3>
+          <h3>إرسال استفسار أو اقتراح أو شكوى أو طلب موعد</h3>
           <div class="citizen-grid">
             <div><label>الاسم الكامل *</label><input name="name" required maxlength="120"></div>
             <div><label>رقم الهاتف</label><input name="phone" type="tel" maxlength="50"></div>
             <div><label>البريد الإلكتروني</label><input name="email" type="text" maxlength="120"></div>
-            <div><label>نوع الرسالة *</label><select name="type" required><option value="استفسار">استفسار</option><option value="اقتراح">اقتراح</option><option value="شكوى">شكوى</option><option value="تبليغ">تبليغ</option></select></div>
+            <div><label>نوع الرسالة *</label><select name="type" required><option value="استفسار">استفسار</option><option value="اقتراح">اقتراح</option><option value="شكوى">شكوى</option><option value="تبليغ">تبليغ</option><option value="طلب موعد">طلب موعد</option></select></div>
             <div class="wide"><label>الموضوع *</label><input name="subject" required maxlength="180"></div>
             <div class="wide"><label>نص الرسالة *</label><textarea name="message" required maxlength="5000"></textarea></div>
             <div class="wide"><label>إرفاق ملف أو صورة (اختياري، حتى 8 MB)</label><input name="attachment" type="file" accept="image/*,.pdf,.doc,.docx,.xls,.xlsx,.txt"></div>
