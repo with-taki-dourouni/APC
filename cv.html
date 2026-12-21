@@ -272,7 +272,7 @@ main,header,footer,section,.container,.hero-inner{max-width:100%}
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
     // نفس رابط Google Apps Script وآلية الإرسال المعتمدة في Index.html
-    const API_URL='https://script.google.com/macros/s/AKfycbxnz4NXaajjKIWb5UPAu3M5H7xpSC6ONZ94rgBrItONp4Q7CbBM_Pev9ZNJavKD6pQ7/exec';
+    const API_URL='https://script.google.com/macros/s/AKfycbwmXAicV_34aIJmrn0t8i8m-Oc2LkTiqrnGIRcKGEhYm824WsLMbECyBWMxCO2ARl20/exec';
     async function apiCall(action,args=[]){if(!API_URL.startsWith('https://script.google.com/'))throw new Error('رابط خدمة الموقع غير مضبوط.');const r=await fetch(API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action,args})});const j=await r.json();if(!j.ok)throw new Error(j.error||'تعذر تنفيذ الطلب');return j.data}
     function renderCitizenReceipt(p,r){
       const box=document.getElementById('citizenReceipt'); if(!box)return;
