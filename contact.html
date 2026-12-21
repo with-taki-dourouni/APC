@@ -109,7 +109,7 @@ nav{display:flex;align-items:center;gap:15px;flex-wrap:wrap;font-size:11px;color
 <div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="close" id="closeModal" aria-label="إغلاق">✕</button><h3 id="modalTitle"></h3><div id="modalBody"></div></div></div>
 <script>
 /* رابط Google Apps Script الحالي للمنصة؛ استبدله إذا كان رابط النشر لديك مختلفاً. */
-const API_URL='https://script.google.com/macros/s/AKfycbxnz4NXaajjKIWb5UPAu3M5H7xpSC6ONZ94rgBrItONp4Q7CbBM_Pev9ZNJavKD6pQ7/exec';
+const API_URL='https://script.google.com/macros/s/AKfycbwmXAicV_34aIJmrn0t8i8m-Oc2LkTiqrnGIRcKGEhYm824WsLMbECyBWMxCO2ARl20/exec';
 async function apiCall(action,args=[]){if(!API_URL.startsWith('https://script.google.com/'))throw new Error('يرجى ضبط رابط تطبيق Google Apps Script.');const response=await fetch(API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action,args})});const result=await response.json();if(!result.ok)throw new Error(result.error||'تعذر تنفيذ الطلب');return result.data}
 const details={
 official:['المنصة الرسمية للاستفسارات والاقتراحات والشكاوى والتبليغات','تُستقبل الرسائل عبر النموذج الإلكتروني في هذه الصفحة. يرجى اختيار نوع الرسالة وكتابة الموضوع والتفاصيل، ويمكن إرفاق صورة أو وثيقة داعمة. تُوجّه الرسائل إلى القناة الإدارية المعتمدة لدراستها والرد عليها وفق طبيعتها والإجراءات المعمول بها.'],
